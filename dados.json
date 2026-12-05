@@ -82,6 +82,11 @@
   },
   "outros": {
     "maior65AnosIsentoPrev": 1903.98
-  }
+  },
+  "escalaTrabalhoPadrao": "CINCO_DOIS",
+  "feriadosNacionais": [],
+  "feriadosEstaduais": [],
+  "feriadosMunicipais": [],
+  "feriadosCategoria": []
 }
 
